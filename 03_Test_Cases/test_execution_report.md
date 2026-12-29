@@ -1,25 +1,40 @@
 # CommerceGuard - Test Execution Report
 
-Application: SauceDemo
-Framework: Playwright + Pytest
-Browser: Chromium
+## Execution Details
+- Execution Date: 29 December 2026
+- Application Under Test: SauceDemo
+- Automation Framework: Pytest
+- Browser Automation: Playwright
+- Total Test Cases: 13
+- Passed: 13
+- Failed: 0
+- Execution Time: 33.16 seconds
 
 ## Test Coverage
 
-1. Homepage loading
-2. Valid login
-3. Invalid login
-4. Add product to cart
-5. Successful checkout
+### UI Testing
+- Store homepage loading
+- Valid login
+- Invalid login
+- Add product to cart
+- Product sorting by price
 
-## Execution Summary
+### Checkout Testing
+- Successful checkout workflow
 
-Total tests: 5
-Passed: [Update after execution]
-Failed: [Update after execution]
-Blocked: [Update after execution]
+### API Testing
+- API response status
+- Product ID validation
+- Product title validation
 
-## Environment
-Operating System: Windows
-Automation: Playwright
-Test Runner: Pytest
+### Database Testing
+- Product existence
+- Product price
+- Product stock
+- Non-existent product validation
+
+## Final Result
+
+13 out of 13 automated tests passed.
+
+Overall Status: PASS
